@@ -10,7 +10,13 @@ role: Student co-lead, gameplay programmer
 duree: 1 month
 
 apercu: /assets/video/la-poste-vr-apercu.mp4
-video: /assets/video/la-poste-vr.mp4
+videos: 
+- titre: La Poste Presentation
+  titre_fr: Présentation à La Poste
+  fichier: /assets/video/la-poste-vr.mp4
+- titre: Gameplay Shwocase
+  titre_fr: Démonstration du gameplay
+  fichier: /assets/video/la-poste-vr-showcase.mp4
 
 resume: >-
   The trainers at La Poste's Mauguio sorting center wanted a new way to teach workplace

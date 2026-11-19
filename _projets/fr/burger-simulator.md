@@ -1,18 +1,17 @@
 ---
 title: Burger Simulator
-accroche: Une simulation de restaurant faite seul, du game design à l'interface.
-role: Solo, tous les systèmes (3C, gameplay, UI, IA)
+accroche: Une simulation de fast food avec les mécaniques typique des jeux de simulation.
+role: Solo, tous les systèmes (3C, gameplay, IA)
 equipe: Solo
 
 resume: >-
-  Je voulais savoir si j'étais capable de faire un jeu complet tout seul. Il s'inspire
-  des simulations de restaurant : les clients arrivent et commandent, on prépare leur
-  repas, on surveille le stock et on se fait livrer les ingrédients.
+  Burger Simulator est inspiré des jeux de simulation sorti
+  récemment. Le but premier était de réaliser le plus de mécaniques possible autour de l'univers de la cuisine, avec des connaissances encore limité pendant sa création. 
+  Le jeu propose un système complet d'achat de matière première et de fournitures avec le système de placement des objets. La création de burgers (cuisson des steaks puis assemblage du burger) et la livraison au client.
 
 contributions:
-  - J'ai écrit le game design document
+  - Création du game design document
   - Déplacements du joueur, caméra et contrôles
   - Préparation des commandes, stock et livraisons, tout ça sur un seul système d'interactions modulaire
   - "L'IA des clients : ils arrivent, commandent et attendent leur plat"
-  - Toute l'interface
 ---

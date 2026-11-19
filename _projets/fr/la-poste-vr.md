@@ -1,18 +1,17 @@
 ---
 title: La Poste VR
-accroche: Une formation à la sécurité en VR pour le centre de tri La Poste de Mauguio, faite avec mon école.
+accroche: Une expérience de formation en réalité virtuelle destinée à sensibiliser les employés aux risques liés à la sécurité au travail. Projet réalisé dans le cadre de ma formation à Objectif 3D.
 role: Co-lead étudiant, programmeur gameplay
-duree: 1 mois
+duree: 3 mois
 
 resume: >-
-  Les formateurs du centre de tri de Mauguio cherchaient une autre façon de parler de
-  sécurité au travail. Avec Objectif 3D, on a conçu une expérience en VR où les employés
-  apprennent à repérer les risques autour de leur poste, avec un module à part sur les
-  dangers de l'alcool au travail.
+  Le centre de tri de La Poste à Mauguio souhaitait proposer une nouvelle approche de la sensibilisation à la sécurité au travail. En collaboration avec les formateurs, nous avons développé une expérience en réalité virtuelle composée de plusieurs modules de formation.
+
+  Le projet permet aux employés d'identifier différentes situations à risque dans leur environnement professionnel, notamment à travers un module consacré aux dangers de l'alcool au travail et un autre dédié à la conduite.
 
 contributions:
-  - J'étais co-lead de l'équipe étudiante, en contact direct avec les formateurs de La Poste
-  - "Je me suis occupé du module alcool : conception et programmation des mini-jeux"
-  - J'ai encadré les étudiants qui travaillaient sur ce module
-  - J'ai fait la finition et le polish de tout le projet avec l'autre lead
+  - Co-lead de l'équipe étudiante, avec un rôle de coordination et un contact direct avec les formateurs de La Poste.
+  - Conception et programmation gameplay du module consacré aux dangers de l'alcool au travail, notamment à travers la création de plusieurs mini-jeux.
+  - Encadrement des étudiants impliqués dans le développement de ce module et suivi de leur avancement.
+  - Travail de finition et de polish sur l'ensemble du projet, en collaboration avec l'autre lead.
 ---
