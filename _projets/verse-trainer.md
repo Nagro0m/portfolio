@@ -1,6 +1,6 @@
 ---
 title: VerseTrainer
-accroche: A LeetCode-style training site for Verse, the language behind UEFN and Unreal Engine 6.
+accroche: A LeetCode-inspired training platform dedicated to Verse, the language behind UEFN and Unreal Engine 6. Personal project designed and launched on my own.
 ordre: 4
 categorie: perso
 annee: 2026
@@ -14,19 +14,17 @@ apercu: /assets/video/versetrainer-apercu.mp4
 video: /assets/video/versetrainer.mp4
 
 resume: >-
-  Epic announced that Verse will become the core language of Unreal Engine 6, but there was
-  no place to practice it outside of UEFN. VerseTrainer fills that gap: short game-style
-  challenges graded instantly in the browser, and a step-by-step track for people starting
-  from zero. I coded the site with Claude, and it took a full month of production to get to
-  a result I'm really happy with.
+  Epic announced that Verse would become the core language of Unreal Engine 6, but no tool made it possible to practice it outside of UEFN. VerseTrainer meets that need with short game-inspired challenges graded instantly in the browser, along with a progressive track for beginners.
+
+  I developed the site with the help of Claude, and a full month of production was needed to reach a truly convincing result.
 
 contributions:
-  - "Designed the product: a numbered challenge bank like LeetCode, every prompt framed as a gameplay problem (loot, damage, enemy waves), with an explained solution"
-  - Built an interpreter for a subset of Verse in TypeScript, running in the browser, so code is graded without any server
-  - "A learning track with lessons, guided exercises and quizzes, plus a placement test for people who already know some Verse"
-  - Accounts, progress, XP, streaks and a leaderboard
-  - An admin panel to write, check and schedule new challenges
-  - A Premium plan with Stripe, and the whole site in English and French
+  - "Product design: a bank of numbered challenges in the style of LeetCode, each prompt framed as a gameplay problem (loot, damage, enemy waves), with an explained solution."
+  - Development of an interpreter for a subset of the Verse language in TypeScript, running in the browser to grade code without any server.
+  - Creation of a learning track made up of lessons, guided exercises and quizzes, complemented by a placement test for those who already know Verse.
+  - Implementation of accounts, progress, XP, streaks and the leaderboard.
+  - Development of an admin panel to write, check and schedule new challenges.
+  - Integration of a Premium plan through Stripe and full translation of the site into English and French.
 
 technos: [Next.js, TypeScript, Monaco Editor, Supabase, Stripe, Vercel]
 

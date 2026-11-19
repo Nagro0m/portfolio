@@ -322,6 +322,15 @@ p { margin: 0 0 1em; }
   letter-spacing: 0.05em;
 }
 
+/* Badge "jeu non annoncé" : cadenas + teinte accent */
+.carte__statut--secret {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-style: dashed;
+}
+
+
 .carte__titre {
   font-size: 1.45rem;
   font-weight: 700;

@@ -35,7 +35,7 @@ layout: default
   <a class="retour" href="{{ t.accueil | append: '#projets' | relative_url }}">{{ t.retour }}</a>
 
   <header class="projet__tete">
-    <p class="projet__type">{{ t.categories[base.categorie] }}{% if base.annee %} · {{ base.annee }}{% endif %}{% if base.en_cours %} · {{ t.en_cours }}{% endif %}</p>
+    <p class="projet__type">{{ t.categories[base.categorie] }}{% if base.annee %} · {{ base.annee }}{% endif %}{% if base.en_cours %} · {{ t.en_cours }}{% endif %}{% if base.non_annonce %} · {{ t.non_annonce }}{% endif %}</p>
     <h1>{{ page.title }}</h1>
     <p class="projet__accroche">{{ x_accroche }}</p>
   </header>
@@ -92,7 +92,7 @@ layout: default
       {%- if x_resume %}
       <section>
         <h2>{{ t.le_projet }}</h2>
-        <p>{{ x_resume }}</p>
+        {{ x_resume | markdownify }}
       </section>
       {%- endif %}
 

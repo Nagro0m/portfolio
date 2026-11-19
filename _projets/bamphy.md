@@ -1,6 +1,6 @@
 ---
 title: Bamphy
-accroche: A puzzle adventure game set in a temple inspired by Angkor Wat.
+accroche: A puzzle adventure game set in a temple inspired by Angkor Wat. Project carried out as part of my training at Objectif 3D.
 ordre: 2
 categorie: ecole
 moteur: Unreal Engine 5.4
@@ -16,13 +16,14 @@ videos:
   fichier: /assets/video/bamphy-mechanics.mp4
 
 resume: >-
-  You explore an old temple inspired by Angkor Wat and solve puzzles that are linked
-  to each other (pressure plates, levers, doors) to find your way through.
+  Bamphy takes the player into an ancient temple inspired by Angkor Wat, where they must find their way by solving a series of interconnected puzzles.
+
+  Progression relies on pressure plates, levers and doors, whose interactions chain together to gradually open up the temple.
 
 contributions:
-  - Led the programming team
-  - Kept the 3C, gameplay and UI programmers working towards the same game
-  - "Programmed the gameplay systems: doors, levers, pressure plates and interactions"
+  - Leadership of the programming team and follow-up on its progress.
+  - Coordination of the 3C, gameplay and UI teams so they all worked towards a shared vision of the game.
+  - "Design and programming of the gameplay systems: doors, levers, pressure plates and interactions."
 
 technos: [Unreal Engine 5, C++, Blueprint, Perforce]
 

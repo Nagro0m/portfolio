@@ -1,6 +1,6 @@
 ---
 title: Tank War
-accroche: My first game, a two-player tank battle running on an engine we wrote in class.
+accroche: My first game, a two-player tank battle developed on an engine built in class. Project carried out as part of my training at Objectif 3D.
 ordre: 6
 categorie: ecole
 annee: 2024
@@ -13,16 +13,16 @@ apercu: /assets/video/tank-war-apercu.mp4
 video: /assets/video/tank-war.mp4
 
 resume: >-
-  Working in pairs, we had two weeks to come up with a concept, find assets and program
-  the game. It runs on a 2D engine we wrote in class, modeled on Unreal (actors,
-  components, game mode).
+  Carried out in pairs, this project had to be completed in two weeks, from finding the concept to programming the game, including gathering the assets.
+
+  The game runs on a 2D engine developed in class, whose architecture is directly inspired by Unreal (actors, components, game mode).
 
 contributions:
-  - Came up with the concept and gameplay with my teammate
-  - Tank customization before each match (tracks, hull, turret)
-  - "Gamepad driving: the trigger accelerates in steps and the tank turns gradually"
-  - Semi-procedural generation of the play area
-  - Two-player fights with shells
+  - Design of the concept and gameplay, together with my teammate.
+  - Tank customization before each match (tracks, hull, turret).
+  - "Programming of gamepad driving: stepped acceleration through the trigger and gradual turning of the tank."
+  - Semi-procedural generation of the play area.
+  - Implementation of two-player fights based on shell firing.
 
 technos: [C++, SFML, Local multiplayer, Procedural generation, Git]
 

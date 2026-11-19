@@ -1,22 +1,22 @@
 ---
 title: Tank War
-accroche: Mon premier jeu, une bataille de tanks à deux joueurs sur un moteur qu'on a codé en cours.
+accroche: Mon premier jeu, un affrontement de tanks à deux joueurs développé sur un moteur conçu en cours. Projet réalisé dans le cadre de ma formation à Objectif 3D.
 role: Programmeur gameplay (binôme)
 equipe: 2 personnes
 duree: 2 semaines
 moteur: Moteur maison (C++ / SFML)
 
 resume: >-
-  En binôme, on avait deux semaines pour trouver un concept, récupérer des assets et
-  programmer le jeu. Il tourne sur un moteur 2D qu'on a écrit en cours, calqué sur
-  Unreal (acteurs, composants, game mode).
+  Réalisé en binôme, ce projet devait être mené en deux semaines, de la recherche du concept à la programmation du jeu, en passant par la récupération des assets.
+
+  Le jeu repose sur un moteur 2D développé en cours, dont l'architecture s'inspire directement d'Unreal (acteurs, composants, game mode).
 
 contributions:
-  - Le concept et le gameplay, imaginés à deux
-  - La personnalisation du tank avant chaque partie (chenilles, châssis, tourelle)
-  - "La conduite à la manette : la gâchette accélère par paliers et le tank tourne progressivement"
-  - La génération semi-procédurale de la zone de jeu
-  - Les combats à deux joueurs avec des obus
+  - Conception du concept et du gameplay, en collaboration avec mon binôme.
+  - Personnalisation du tank avant chaque partie (chenilles, châssis, tourelle).
+  - "Programmation de la conduite à la manette : accélération par paliers via la gâchette et rotation progressive du tank."
+  - Génération semi-procédurale de la zone de jeu.
+  - Mise en place des affrontements à deux joueurs, à base de tirs d'obus.
 ---
 
 ### Un moteur organisé comme Unreal

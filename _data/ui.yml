@@ -38,6 +38,7 @@ en:
   plateforme: Platform
   annee: Year
   en_cours: In progress
+  non_annonce: Unannounced game
   precedent: Previous project
   suivant: Next project
   contact_titre: Contact
@@ -91,6 +92,7 @@ fr:
   plateforme: Plateforme
   annee: Année
   en_cours: En cours
+  non_annonce: Unannounced game
   precedent: Projet précédent
   suivant: Projet suivant
   contact_titre: Contact

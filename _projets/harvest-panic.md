@@ -1,6 +1,6 @@
 ---
 title: Harvest Panic
-accroche: A small farming game where crows try to eat your wheat before you can harvest it.
+accroche: A farming game where the player has to harvest their wheat before waves of crows devour it. Personal project made for my portfolio.
 ordre: 7
 categorie: perso
 annee: 2026
@@ -14,17 +14,16 @@ apercu: /assets/video/harvest-panic-apercu.mp4
 video: /assets/video/harvest-panic.mp4
 
 resume: >-
-  A short game I'm making for my portfolio, from scratch in Blueprints with Fab's assets.
-  a small farm and its wheat fields. You harvest the fields yourself while crows come in
-  waves to eat the wheat. Harvested wheat earns you coins, and any wheat the crows eat
-  has to be paid back with interest.
+  Harvest Panic is built from scratch in Blueprints, using assets from Fab. The player runs a small farm and harvests the wheat fields themselves, while crows come in waves to feed on them.
+
+  Harvested wheat earns coins, while any wheat eaten by the crows has to be paid back with interest.
 
 contributions:
-  - Crow AI built with a Behavior Tree
-  - Game manager in the Game Instance (coins, what you owe, unlocked fields)
-  - Harvesting tools you can upgrade to widen their range
-  - "Throwable vegetables bought in a shop: simple shots first, then explosive or multi-shot throws, up to the watermelon"
-  - Fields rated from 1 to 10 in difficulty, unlocked one after another
+  - Design of the crow AI using a Behavior Tree.
+  - Implementation of a game manager in the Game Instance, handling coins, debt and unlocked fields.
+  - Creation of upgradable harvesting tools whose area of effect grows with each upgrade.
+  - "Development of throwable vegetables bought in a shop: simple shots first, then explosive or multi-shot throws, up to the watermelon."
+  - Design of a field-based progression, with fields rated from 1 to 10 in difficulty and unlocked one after another.
 
 technos: [Unreal Engine 5, Blueprint, Behavior Tree, Game AI]
 

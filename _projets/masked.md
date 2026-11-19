@@ -1,6 +1,6 @@
 ---
 title: Masked
-accroche: A room-by-room roguelike made in 48 hours at Global Game Jam 2026, on the theme "Mask".
+accroche: A room-by-room roguelike developed in 48 hours during Global Game Jam 2026, on the theme "Mask".
 ordre: 8
 categorie: jam
 annee: 2026
@@ -12,12 +12,11 @@ apercu: /assets/video/masked-apercu.mp4
 video: /assets/video/masked.mp4
 
 resume: >-
-  You move from room to room, fight masks and try to get the highest score you can.
-  Once you leave a room, there's no going back.
+  Masked has the player progress from room to room while fighting masks, with the goal of reaching the highest possible score. Every room left behind becomes inaccessible, making any backtracking impossible.
 
 contributions:
-  - Random generation of the rooms
-  - The events that trigger when you walk into a new room
+  - Programming of the random room generation.
+  - Implementation of the events triggered when entering each new room.
 
 technos: [Unreal Engine, C++, Blueprint, Procedural generation, Perforce]
 

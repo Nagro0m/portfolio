@@ -1,14 +1,13 @@
 ---
 title: Masked
-accroche: Un roguelike de salle en salle, fait en 48 h à la Global Game Jam 2026 sur le thème « Masque ».
+accroche: Un roguelike en salles successives, développé en 48 heures lors de la Global Game Jam 2026 sur le thème « Masque ».
 role: Programmeur gameplay, génération des salles
 duree: 48 heures
 
 resume: >-
-  On passe de salle en salle en combattant des masques, pour faire le meilleur score
-  possible. Une fois qu'on a quitté une salle, impossible d'y revenir.
+  Masked propose au joueur de progresser de salle en salle en affrontant des masques, avec pour objectif d'obtenir le meilleur score possible. Chaque salle quittée devient inaccessible, ce qui rend tout retour en arrière impossible.
 
 contributions:
-  - La génération aléatoire des salles
-  - Les événements qui se déclenchent quand on entre dans une nouvelle salle
+  - Programmation de la génération aléatoire des salles.
+  - Mise en place des événements déclenchés à l'entrée de chaque nouvelle salle.
 ---

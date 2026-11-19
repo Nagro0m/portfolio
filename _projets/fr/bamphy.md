@@ -1,14 +1,15 @@
 ---
 title: Bamphy
-accroche: Un jeu d'aventure à énigmes dans un temple inspiré d'Angkor Vat.
+accroche: Un jeu d'aventure et d'énigmes se déroulant dans un temple inspiré d'Angkor Vat. Projet réalisé dans le cadre de ma formation à Objectif 3D.
 role: Lead programmation, programmeur gameplay
 
 resume: >-
-  On explore un vieux temple inspiré d'Angkor Vat et on résout des énigmes liées entre
-  elles (plaques de pression, leviers, portes) pour trouver son chemin.
+  Bamphy plonge le joueur dans un ancien temple inspiré d'Angkor Vat, dont il doit trouver le chemin en résolvant une série d'énigmes liées entre elles.
+
+  La progression repose sur des plaques de pression, des leviers et des portes, dont les interactions s'enchaînent pour ouvrir peu à peu le temple.
 
 contributions:
-  - J'ai dirigé l'équipe de programmation
-  - J'ai fait en sorte que les pôles 3C, gameplay et UI avancent sur le même jeu
-  - "J'ai programmé les systèmes de gameplay : portes, leviers, plaques de pression et interactions"
+  - Direction de l'équipe de programmation et suivi de son avancement.
+  - Coordination des pôles 3C, gameplay et UI afin qu'ils avancent sur une vision commune du jeu.
+  - "Conception et programmation des systèmes de gameplay : portes, leviers, plaques de pression et interactions."
 ---

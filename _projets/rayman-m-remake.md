@@ -1,6 +1,6 @@
 ---
 title: Rayman M Remake
-accroche: A Rayman M race track rebuilt in Unreal, playable locally or online through Steam.
+accroche: A remake of a Rayman M race track in Unreal Engine, playable locally or online through Steam. Project carried out as part of my training at Objectif 3D.
 ordre: 5
 categorie: ecole
 moteur: Unreal Engine
@@ -10,13 +10,12 @@ apercu: /assets/video/rayman-m-remake-apercu.mp4
 video: /assets/video/rayman-m-remake.mp4
 
 resume: >-
-  We remade one level of Rayman M as close to the original as we could, then added
-  multiplayer so you can race your friends on the same screen or online through Steam.
+  The goal of this project was to recreate a Rayman M level as faithfully as possible, then add a multiplayer mode so friends can race each other, on the same screen or online through Steam.
 
 contributions:
-  - "Programmed all of the 3C: character movement, camera and controls"
-  - Brought in and tuned the many mechanics from the original game
-  - "Helped finish the game: cleaned up the assets, added visual effects and improved the track"
+  - "Programming of all the 3C: character movement, camera and controls."
+  - Integration and tuning of the many mechanics from the original game.
+  - "Contribution to finishing the game: asset harmonization, visual effects and track improvements."
 
 technos: [Unreal Engine, C++, Blueprint, Multiplayer, Steam, Perforce]
 

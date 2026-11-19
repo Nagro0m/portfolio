@@ -1,14 +1,13 @@
 ---
 title: Rayman M Remake
-accroche: Un circuit de Rayman M refait sous Unreal, jouable en local ou en ligne via Steam.
+accroche: Le remake d'un circuit de Rayman M sous Unreal Engine, jouable en local ou en ligne via Steam. Projet réalisé dans le cadre de ma formation à Objectif 3D.
 role: Programmeur 3C
 
 resume: >-
-  On a refait un niveau de Rayman M le plus fidèlement possible, puis on a ajouté du
-  multijoueur pour faire la course entre amis, sur le même écran ou en ligne via Steam.
+  L'objectif de ce projet était de reproduire un niveau de Rayman M le plus fidèlement possible, puis d'y intégrer un mode multijoueur permettant de s'affronter entre amis, sur le même écran ou en ligne via Steam.
 
 contributions:
-  - "J'ai programmé tous les 3C : déplacements du personnage, caméra et contrôles"
-  - J'ai intégré et réglé les nombreuses mécaniques du jeu d'origine
-  - "J'ai aidé à finir le jeu : harmonisation des assets, effets visuels, amélioration du circuit"
+  - "Programmation de l'ensemble des 3C : déplacements du personnage, caméra et contrôles."
+  - Intégration et réglage des nombreuses mécaniques issues du jeu d'origine.
+  - "Participation à la finalisation du jeu : harmonisation des assets, effets visuels et amélioration du circuit."
 ---
