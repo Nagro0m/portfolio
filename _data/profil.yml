@@ -44,7 +44,7 @@ en:
     - groupe: Engines
       items: [Unreal Engine 5 (C++, Blueprint), Unity (C#)]
     - groupe: Languages
-      items: [C++, C#, Python (tools, automation)]
+      items: [C++, C#, Python (tools, automation), Verse]
     - groupe: Areas
       items: [Gameplay, 3C, Game AI, Multiplayer, Procedural generation, VR]
     - groupe: Tools
@@ -95,7 +95,7 @@ fr:
     - label: Moteurs
       valeur: Unreal Engine 5, Unity
     - label: Langages
-      valeur: C++, C#, Python
+      valeur: C++, C#, Python, Verse
     - label: Basé à
       valeur: Montpellier
 
@@ -114,7 +114,7 @@ fr:
     - groupe: Moteurs
       items: [Unreal Engine 5 (C++, Blueprint), Unity (C#)]
     - groupe: Langages
-      items: [C++, C#, Python (outils, automatisation)]
+      items: [C++, C#, Python (outils, automatisation), Verse]
     - groupe: Domaines
       items: [Gameplay, 3C, IA de jeu, Multijoueur, Génération procédurale, VR]
     - groupe: Outils
