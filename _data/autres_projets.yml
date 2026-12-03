@@ -3,8 +3,8 @@
   outils: [Unreal Engine 5, C++, Chaos Vehicles, Perforce]
   en: A ski resort simulation I contribute to as a volunteer. I worked on the snowplow (Chaos vehicle, steering wheel force feedback, cruise control) and a crowd system for 100 to 300 skiers.
   fr: Une simulation de station de ski sur laquelle je contribue bénévolement. J'ai travaillé sur la déneigeuse (véhicule Chaos, retour de force au volant, régulateur de vitesse) et sur une foule de 100 à 300 skieurs.
-  media: /assets/video/mws_ski
-  
+  media: /assets/video/mws_ski.mp4
+
 - id: pcg-buildings
   nom: Procedural buildings
   nom_fr: Bâtiments procéduraux
